@@ -1,0 +1,11 @@
+{
+  "name": "u-motasimfuad-the-worst-pizza-topping-062c6893",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: a pitch for the Open Mic Pizza, topped with a stranger's unpublished poetry.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
